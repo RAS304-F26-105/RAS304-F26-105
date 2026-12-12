@@ -697,17 +697,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#title-software-hardware-v20" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        title: Software &amp; Hardware V2.0
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#version-20-system-software-improvements" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -912,17 +901,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#title-software-hardware-v20" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        title: Software &amp; Hardware V2.0
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#version-20-system-software-improvements" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1098,9 +1076,10 @@
 <h3 id="overview-architecture-decisions">Overview &amp; Architecture Decisions</h3>
 <p>The Team 105 Handheld LiDAR Accessibility Aid coordinates five subsystems—Power Distribution, Trigger, Laser/Scanning, Data Collection, and Interpretation—built around PIC18F57Q43 Curiosity Nano microcontrollers communicating over 115200 baud, 8N1 UART interfaces. Modular firmware files (<code>main.c</code>, <code>config.h</code>, <code>mcc_glue.h</code>, <code>team_stubs.c/.h</code>, <code>lidar.c/.h</code>, <code>motor.c/.h</code>, <code>console.c/.h</code>, and <code>scan_math.h</code>) separate hardware initialization, sensor parsing, scan math, motor/alert actuation, and serial console output so individual modules can be tested with stubs before full-system integration. Grounding the design in PIC18F57Q43 peripherals and clear module boundaries keeps timing deterministic and lets team members iterate on individual subsystems without waiting on every board to be assembled simultaneously. Using separate source and header pairs with explicit stub replacements also prevents compile-time deadlocks when a teammate's hardware interface or downstream board is still under revision.</p>
 <hr>
-<h2 id="title-software-hardware-v20">title: Software &amp; Hardware V2.0</h2>
+<p>Software &amp; Hardware V2.0</p>
 <h2 id="version-20-system-software-improvements">Version 2.0 System &amp; Software Improvements</h2>
 <p>In Version 1.0/1.1 of the Handheld LiDAR Accessibility Aid, five separate PIC18F57Q43 Curiosity Nano boards coordinate power distribution, user trigger input, LiDAR scanning, scan data collection, and audio/haptic interpretation over 115200 baud UART links. Based on schematic analysis, bench testing, and subsystem integration, a Version 2.0 revision would focus on the following improvements:</p>
+<hr>
 <ol>
 <li><strong>Unified Power Rail &amp; Software-Controlled Load Switching:</strong> In Version 1.0, the Power Board (<code>J4</code>, <code>J5</code>, <code>J6</code>) supplies power continuously whenever 12 V is connected to <code>J1</code>, and the firmware can only report overcurrent events over UART rather than isolating a fault. Version 2.0 would add microcontroller-driven load switches or e-fuses on each subsystem output so firmware can shut down a faulted rail while keeping the rest of the system alive, while standardizing on regulated 5 V logic distribution across all boards.</li>
 <li><strong>Standardized Packet Framing, Checksums, and Heartbeats:</strong> Because scanning, data collection, and interpretation run across independent UART links (<code>J1</code>, <code>J2</code>, <code>J3</code>), Version 2.0 would enforce a unified binary or framed packet protocol with start/end delimiters, CRC/checksum validation, and periodic subsystem heartbeat packets so dropped bytes or disconnected ribbon cables are detected immediately.</li>
