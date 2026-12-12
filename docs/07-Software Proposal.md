@@ -47,12 +47,13 @@ Software Design and Team Report
 The Team 105 Handheld LiDAR Accessibility Aid coordinates five subsystems—Power Distribution, Trigger, Laser/Scanning, Data Collection, and Interpretation—built around PIC18F57Q43 Curiosity Nano microcontrollers communicating over 115200 baud, 8N1 UART interfaces. Modular firmware files (`main.c`, `config.h`, `mcc_glue.h`, `team_stubs.c/.h`, `lidar.c/.h`, `motor.c/.h`, `console.c/.h`, and `scan_math.h`) separate hardware initialization, sensor parsing, scan math, motor/alert actuation, and serial console output so individual modules can be tested with stubs before full-system integration. Grounding the design in PIC18F57Q43 peripherals and clear module boundaries keeps timing deterministic and lets team members iterate on individual subsystems without waiting on every board to be assembled simultaneously. Using separate source and header pairs with explicit stub replacements also prevents compile-time deadlocks when a teammate's hardware interface or downstream board is still under revision.
 
 ---
-title: Software & Hardware V2.0
----
+Software & Hardware V2.0
 
 ## Version 2.0 System & Software Improvements
 
 In Version 1.0/1.1 of the Handheld LiDAR Accessibility Aid, five separate PIC18F57Q43 Curiosity Nano boards coordinate power distribution, user trigger input, LiDAR scanning, scan data collection, and audio/haptic interpretation over 115200 baud UART links. Based on schematic analysis, bench testing, and subsystem integration, a Version 2.0 revision would focus on the following improvements:
+
+---
 
 1. **Unified Power Rail & Software-Controlled Load Switching:** In Version 1.0, the Power Board (`J4`, `J5`, `J6`) supplies power continuously whenever 12 V is connected to `J1`, and the firmware can only report overcurrent events over UART rather than isolating a fault. Version 2.0 would add microcontroller-driven load switches or e-fuses on each subsystem output so firmware can shut down a faulted rail while keeping the rest of the system alive, while standardizing on regulated 5 V logic distribution across all boards.
 2. **Standardized Packet Framing, Checksums, and Heartbeats:** Because scanning, data collection, and interpretation run across independent UART links (`J1`, `J2`, `J3`), Version 2.0 would enforce a unified binary or framed packet protocol with start/end delimiters, CRC/checksum validation, and periodic subsystem heartbeat packets so dropped bytes or disconnected ribbon cables are detected immediately.
