@@ -9,7 +9,7 @@ title: Software Design and Team Report
 | **Jose Baldenegro** | Power Distribution & Current Monitoring Board | [Jose Baldenegro Datasheet](https://jabalden-max.github.io/JaBalden_RAS304_F26/) |
 | **Khun Oo** | Data Collection Board | [Khun Oo Datasheet](https://wanderer-annoy.github.io/khunoo_RAS304_F26/) |
 | **Mohammed Al Rasbi** | Interpretation & Haptic/Audio Alert Board | [Mohammed Al Rasbi Datasheet](https://rasbi-m.github.io/malrasbi_RAS304_fall26/) |
-| **Ivan Cruz** | Trigger / Control Subsystem | [Isaiah Cruz Datasheet](https://crimisonshadow.github.io/-iccruz_RAS304_F26/) |
+| **Isaiah Cruz** | Trigger / Control Subsystem | [Isaiah Cruz Datasheet](https://crimisonshadow.github.io/-iccruz_RAS304_F26/) |
 | **William** | Laser / Scanning Subsystem | [William Layja Datasheet](https://williamlayja.github.io/wlayja_RAS304_F26/) |
 
 ---
