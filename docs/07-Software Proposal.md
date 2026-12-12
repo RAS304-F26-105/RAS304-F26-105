@@ -25,7 +25,7 @@ This page will go through our **software proposal** and all the results we had w
 
 
 ---
-title: Software Design and Team Report
+Software Design and Team Report
 ---
 
 ### Team 105 Individual Datasheets
@@ -100,11 +100,6 @@ Inter-board communication relies on consistent serial framing, clear threshold m
 3. **Multi-Band Distance-to-Audio/Haptic Mapping (100 cm Entry):** A single static alarm would not convey changing obstacle proximity effectively to a user. The software design evolved around a 100 cm alert onset with stepped audio frequencies (~750 Hz, 1.2 kHz, and 1.8 kHz) paired with shorter vibration intervals (650 ms, 400 ms, and 250 ms) as distance decreases. Layering both pitch and pulse cadence gave the user unmistakable spatial cues as hazards moved closer.
 4. **Separated Bench-Verification Firmware from Full Integration Firmware:** Troubleshooting hardware wiring, I²C acknowledgments, ADC scaling, and UART links at the same time as full LiDAR streaming made fault isolation harder during bring-up. Creating standalone bench-verification programs—such as button-triggered speaker and vibration tests with I²C NACK LED flashing and UART current monitoring—enabled targeted hardware checks prior to running integrated firmware. That separation let the team confirm power rails, actuator drivers, and sensor channels one piece at a time before combining full system loops.
 5. **Alignment with Power-Rail & Hardware Revision Constraints:** Miscommunication around power expectations (9 V vs. 5 V / 12 V rails) and hardwired, non-switched power outputs shaped how subsystems reported status. The software design adapted to monitor and report conditions over UART and status LEDs while respecting hardware-controlled power rails and PIC18F57Q43 pin/MCC configurations. Rather than assuming firmware could cut power to a faulted rail in hardware, status code focused on accurate sensing, clear LED/UART reporting, and safe operation within existing hardware limits.
-
-### Diagrams
-
-![Team Software Architecture Diagram](image/TeamSoftwareProposaldrawio.png)
-![Team Block Diagram](image/lidar-team-block-diagram.drawio.webp)
 
 ---
 
