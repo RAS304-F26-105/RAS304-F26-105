@@ -75,8 +75,7 @@ Inter-board communication relies on consistent serial framing, clear threshold m
 
 
 ---
-title: Reflection & Lessons Learned
----
+### Reflection & Lessons Learned
 
 ## Lessons Learned (Top 10)
 
