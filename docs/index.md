@@ -29,4 +29,4 @@ Project Phoenix Phorse is focused on the development of a portable, rechargeable
 | Handyman  | Khun Nyeinn Pyayt Oo   | [link](https://wanderer-annoy.github.io/khunoo_RAS304_F26/) |
 | Intelligent Non-Organic Specialist  | Mohammed Al Rasbi      | [link](https://rasbi-m.github.io/malrasbi_RAS304_fall26/) |
 | Researcher and Graphic Designer | Jose Baldenegro        | [link](https://jabalden-max.github.io/JaBalden_RAS304_F26/) |
-| Co-Captain  | Isaiah Cruz            | [link](https://ras-embedded-systems.github.io/RAS304DataSheetTemplate/) |
+| Co-Captain  | Isaiah Cruz            | [link](https://crimisonshadow.github.io/-iccruz_RAS304_F26/) |
