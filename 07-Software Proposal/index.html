@@ -641,15 +641,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#title-software-design-and-team-report" class="md-nav__link">
+  <a href="#software-design-and-team-report" class="md-nav__link">
     <span class="md-ellipsis">
       
-        title: Software Design and Team Report
+        Software Design and Team Report
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="title: Software Design and Team Report">
+    <nav class="md-nav" aria-label="Software Design and Team Report">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -746,17 +746,6 @@
     <span class="md-ellipsis">
       
         Top 5 Biggest Software Design Changes Since Software Proposal
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#diagrams" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Diagrams
       
     </span>
   </a>
@@ -867,15 +856,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#title-software-design-and-team-report" class="md-nav__link">
+  <a href="#software-design-and-team-report" class="md-nav__link">
     <span class="md-ellipsis">
       
-        title: Software Design and Team Report
+        Software Design and Team Report
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="title: Software Design and Team Report">
+    <nav class="md-nav" aria-label="Software Design and Team Report">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -979,17 +968,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#diagrams" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Diagrams
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#reflection-lessons-learned" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1077,7 +1055,7 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="image/ImageShowcase.png" data-desc-position="bottom"><img alt="showcase" src="image/ImageShowcase.png"></a>
 <strong>Figure 3:</strong> Innovation Showcase Spring '25, where the products were a STEM-themed display that demonstrates a single scientific/engineering concept with the intended user of K-12 students interested in learning about science, technology, engineering, or math.</p>
 <hr>
-<h2 id="title-software-design-and-team-report">title: Software Design and Team Report</h2>
+<h2 id="software-design-and-team-report">Software Design and Team Report</h2>
 <h3 id="team-105-individual-datasheets">Team 105 Individual Datasheets</h3>
 <table>
 <thead>
@@ -1169,9 +1147,6 @@
 <li><strong>Separated Bench-Verification Firmware from Full Integration Firmware:</strong> Troubleshooting hardware wiring, I²C acknowledgments, ADC scaling, and UART links at the same time as full LiDAR streaming made fault isolation harder during bring-up. Creating standalone bench-verification programs—such as button-triggered speaker and vibration tests with I²C NACK LED flashing and UART current monitoring—enabled targeted hardware checks prior to running integrated firmware. That separation let the team confirm power rails, actuator drivers, and sensor channels one piece at a time before combining full system loops.</li>
 <li><strong>Alignment with Power-Rail &amp; Hardware Revision Constraints:</strong> Miscommunication around power expectations (9 V vs. 5 V / 12 V rails) and hardwired, non-switched power outputs shaped how subsystems reported status. The software design adapted to monitor and report conditions over UART and status LEDs while respecting hardware-controlled power rails and PIC18F57Q43 pin/MCC configurations. Rather than assuming firmware could cut power to a faulted rail in hardware, status code focused on accurate sensing, clear LED/UART reporting, and safe operation within existing hardware limits.</li>
 </ol>
-<h3 id="diagrams">Diagrams</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../image/TeamSoftwareProposaldrawio.png" data-desc-position="bottom"><img alt="Team Software Architecture Diagram" src="../image/TeamSoftwareProposaldrawio.png"></a>
-<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../image/lidar-team-block-diagram.drawio.webp" data-desc-position="bottom"><img alt="Team Block Diagram" src="../image/lidar-team-block-diagram.drawio.webp"></a></p>
 <hr>
 <h3 id="reflection-lessons-learned">Reflection &amp; Lessons Learned</h3>
 <h2 id="lessons-learned-top-10">Lessons Learned (Top 10)</h2>
